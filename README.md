@@ -5,7 +5,7 @@
 
 ###### <p align="center">*This is official repository maintained by us*
 ###### <p align="center"> *[**@i_am_albin_praveen**](https://www.instagram.com/i_am_albin_praveen/) ❤️*
-###### <p align="center"> *You can check [MY WEBSITE](https://albinpraveen.github.io)✌*
+###### <p align="center"> *You can check [MY WEBSITE](https://albinpraveen.com)✌*
 ---
 ### What is ALBY-TERMUX??
 ALBY-TERMUX or Termux will Help to Customise Your Termux in such a way that you will Enjoy using Termux it will give you a morden look and we also have add a feature of password,so now you can also set Password on your Termux and protect it so no one can login in your termux in absence of you.
